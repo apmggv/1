@@ -1,0 +1,5 @@
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class com.yg.goofradar.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

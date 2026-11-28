@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">捡漏雷达</string>
+    <string name="settings">设置</string>
+    <string name="scan_now">立即扫描</string>
+    <string name="start_radar">开始雷达</string>
+    <string name="stop_radar">停止雷达</string>
+
+    <string name="tab_keyword_hint">关键词（空格分隔 = 任意命中）</string>
+    <string name="empty_hint">还没有命中。写好关键词后点「立即扫描」。</string>
+
+    <string name="ch_new">上新提醒</string>
+    <string name="ch_new_desc">命中筛选条件的新宝贝会在这里推送</string>
+    <string name="ch_auction">拍卖倒计时</string>
+    <string name="ch_auction_desc">拍卖结束前的倒计时提醒</string>
+    <string name="ch_service">雷达运行中</string>
+
+    <string name="open_platform">打开原平台下单</string>
+    <string name="copy_link">复制链接</string>
+    <string name="add_reminder">加入倒计时提醒</string>
+    <string name="close">关闭</string>
+
+    <string name="sv_keywords">关键词（空格或换行分隔，OR 命中）</string>
+    <string name="sv_must_all">必须命中全部关键词</string>
+    <string name="sv_exclude">排除词（空格或换行分隔）</string>
+    <string name="sv_price_min">最低价（CNY，0=不限）</string>
+    <string name="sv_price_max">最高价（CNY，0=不限）</string>
+    <string name="sv_regions">卖家地区白名单（空格分隔，空=不限）</string>
+    <string name="sv_interval">轮询间隔（秒，≥30）</string>
+    <string name="sv_lead">拍卖提前提醒（分钟）</string>
+    <string name="sv_platforms">监控平台</string>
+    <string name="sv_notify">新宝贝通知</string>
+    <string name="sv_translate">自动翻译标题</string>
+    <string name="sv_fx">自动货币换算</string>
+    <string name="sv_auction_only">只看拍卖</string>
+    <string name="sv_cookie_xianyu">闲鱼 Cookie（_m_h5_tk 等，可留空走 Web 通道）</string>
+    <string name="sv_cookie_zz">转转 Cookie（可留空走 Web 通道）</string>
+    <string name="sv_remote">远程采集服务地址（如 http://192.168.1.10:8899，空=本地直连）</string>
+    <string name="sv_save">保存并重启雷达</string>
+    <string name="sv_cancel">取消</string>
+</resources>
